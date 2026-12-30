@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><title>Косой свет, бюро интерьеров</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Концепт сайта бюро интерьеров">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Forum&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ox:#5f1725;--night:#2b0d15;--ash:#dcd5d8;--mist:#efebed;--sky:#a9bdd2;--ink:#26161a;--bg:#d9d9e3;--fg:#26161a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--mist);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%}a{color:inherit}h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,.big{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,68px)}h3{font-size:20px;font-weight:600;line-height:1.3}
+.w{width:min(1320px,100% - 48px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.hero{background:var(--bg);color:var(--fg);min-height:100svh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:32px;padding:22px 0}
+.logo{font:400 27px/1 Forum,serif;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:12px}
+nav{display:flex;gap:28px}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:0;border-radius:2px;background:var(--ox);color:#fff;font:500 17px/1 "Golos Text",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}.btn:hover{background:#7d2436}
+header .btn{min-height:46px;background:transparent;color:inherit;border:1px solid currentColor;padding:0 20px;font-size:16px}
+.head{display:grid;grid-template-columns:2.1fr 1fr;gap:48px;align-items:end;padding:10px 0 30px}
+h1{font-size:clamp(42px,5.9vw,92px);line-height:.96}.head p{max-width:36ch;padding-bottom:8px}
+.room{position:relative;flex:1;min-height:440px;overflow:hidden}
+.room img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:50% 58%}
+.time{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);width:min(560px,100% - 32px);background:var(--night);color:#f4ecee;padding:10px 22px 2px;border-radius:3px}
+.time output{font:400 30px/1 Forum,serif;display:block}.time label{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0;cursor:grab;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:linear-gradient(90deg,#a9bdd2,#fff4dc 50%,#d9803f)}
+input[type=range]::-moz-range-track{height:4px;background:linear-gradient(90deg,#a9bdd2,#fff4dc 50%,#d9803f)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-13px;border-radius:50%;background:#ffe9c2;border:0;box-shadow:0 0 0 6px #ffe9c238}
+input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:#ffe9c2;border:0;box-shadow:0 0 0 6px #ffe9c238}
+.idea{display:grid;grid-template-columns:5fr 6fr;background:var(--ox);color:#f8eef0}.idea img{height:100%;object-fit:cover;max-height:860px}
+.idea>div{padding:clamp(56px,8vw,128px) clamp(24px,6vw,104px);display:flex;flex-direction:column;justify-content:center;gap:28px}.idea p{max-width:46ch;color:#efd9dd}
+.mats{padding:clamp(72px,9vw,136px) 0}.mats .top{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end;margin-bottom:48px}.mats .top p{max-width:44ch}
+.sw{display:grid;grid-template-columns:2.2fr 1.5fr 1.3fr 1fr .7fr;gap:0}.sw li>i{display:block;height:clamp(180px,24vw,340px)}.sw h3{margin:18px 0 4px}.sw p{font-size:16px;line-height:1.45;padding-right:20px;color:#5c4a4f}
+.work{background:var(--sky)}.work .w{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,6vw,96px);padding:clamp(72px,9vw,128px) 0;align-items:center}
+.work ol{margin-top:36px;border-top:1px solid #26161a55}.work li{display:grid;grid-template-columns:8.5em 1fr;gap:20px;padding:18px 0;border-bottom:1px solid #26161a55}.work li b{font-weight:600}
+.price{padding:clamp(72px,9vw,136px) 0}.price ul{margin-top:44px}.price li{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:40px;align-items:baseline;padding:30px 0;border-top:1px solid #26161a40}.price li:last-child{border-bottom:1px solid #26161a40}.price h3{font:400 34px/1.1 Forum,serif}.price .big{font-size:34px;white-space:nowrap}.price p{max-width:52ch}
+.ask{background:var(--night);color:#f4e9eb}.ask .w{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(36px,7vw,110px);padding:clamp(72px,9vw,128px) 0}.ask p{margin-top:24px;max-width:42ch;color:#dcc6cb}
+form{display:grid;gap:22px}form label{display:grid;gap:8px;font-weight:500}
+input[type=text],input[type=tel],select{width:100%;height:56px;padding:0 16px;border:1px solid #a98790;border-radius:2px;background:#3b1720;color:#fff;font:400 17px "Golos Text",sans-serif}
+.ask .btn{background:#ffe9c2;color:var(--night)}.ask .btn:hover{background:#fff}.msg{min-height:28px;margin:0!important}
+footer{background:var(--night);color:#c9adb4;font-size:15px}footer .w{padding:26px 0;border-top:1px solid #ffffff26}
+@media(max-width:860px){.w{width:calc(100% - 32px)}nav{display:none}header{gap:14px;padding:14px 0}.logo{font-size:23px}header .btn{padding:0 14px;font-size:15px}.head{grid-template-columns:1fr;gap:18px;padding:14px 0 26px}.room{min-height:500px}.time{bottom:16px;padding:14px 18px 6px}.time output{font-size:26px}
+.idea,.mats .top,.work .w,.ask .w{grid-template-columns:1fr}.idea img{max-height:460px}.mats .top{gap:20px}.sw{grid-template-columns:1fr}.sw li{display:grid;grid-template-columns:38% 1fr;gap:18px;align-items:center}.sw li>i{height:112px}.sw h3{margin:0 0 4px}.sw p{padding:0}.work li{grid-template-columns:7em 1fr;gap:14px}.price li{grid-template-columns:1fr;gap:10px;padding:26px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<section class="hero" id="hero"><div class="w"><header><a class="logo" href="#hero"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 29V13a12 12 0 0 1 24 0v16z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 29 27 11v18z" fill="currentColor"/></svg>Косой свет</a><nav><a href="#mats">Материалы</a><a href="#work">Как работаем</a><a href="#price">Цены</a></nav><a class="btn" href="#ask">Обсудить проект</a></header>
+<div class="head"><h1>Интерьер, который меняется с солнцем</h1><p>Проектируем квартиры и дома от света: сначала смотрим, как он идёт по комнате, потом расставляем мебель.</p></div></div>
+<div class="room" id="room"><img src="img/morning.jpg" alt="Гостиная с бордовым диваном в утреннем свете"><img src="img/noon.jpg" alt="" id="i1"><img src="img/evening.jpg" alt="" id="i2">
+<div class="time"><label for="t"><output id="clock" for="t">8:00</output><span id="say">Солнце на стене за диваном</span></label><input id="t" type="range" min="0" max="100" value="0" aria-label="Время суток"></div></div></section>
+<section class="idea"><img src="img/niche.jpg" alt="Арочная ниша с книгами и керамикой"><div><h2>Одна комната, три настроения</h2><p>Потяните ползунок вверху: мебель остаётся на месте, а комната становится другой. Утром работает стена за диваном, днём пол и текстура ковра, вечером ниша и лампы.</p><p>Такой просчёт делаем для каждой комнаты до ремонта. Вы видите интерьер в восемь утра и в девять вечера, а не только на парадной картинке.</p></div></section>
+<section class="mats" id="mats"><div class="w"><div class="top"><h2>Из чего сделана эта гостиная</h2><p>Пять материалов на всю комнату. Каждый проверили при дневном и тёплом электрическом свете.</p></div>
+<ul class="sw"><li><i style="background:url(img/plaster.jpg) center/cover"></i><div><h3>Минеральная штукатурка</h3><p>Матовая, ловит косой свет и не бликует</p></div></li><li><i style="background:url(img/boucle.jpg) center/cover"></i><div><h3>Бордовый букле</h3><p>Диван и глубина ниши</p></div></li><li><i style="background:url(img/walnut.jpg) center/cover"></i><div><h3>Орех</h3><p>Стол, полки, каркас кресла</p></div></li><li><i style="background:url(img/wool.jpg) center/cover"></i><div><h3>Голубая шерсть</h3><p>Кресло и подушка</p></div></li><li><i style="background:url(img/brass.jpg) center/cover"></i><div><h3>Латунь</h3><p>Торшер</p></div></li></ul></div></section>
+<section class="work" id="work"><div class="w"><div><h2>Четырнадцать недель до готовых чертежей</h2><ol><li><b>1-я неделя</b><span>Обмеры и карта света: где солнце утром, днём и вечером</span></li><li><b>2–4 недели</b><span>Планировка, два варианта на выбор</span></li><li><b>5–9 недели</b><span>Визуализации каждой комнаты при трёх видах света</span></li><li><b>10–14 недели</b><span>Рабочие чертежи, ведомость материалов, список мебели с ценами</span></li></ol></div><img src="img/table.jpg" alt="Ореховый столик с вазой на фоне бордового дивана"></div></section>
+<section class="price" id="price"><div class="w"><h2>Сколько стоит проект</h2><ul><li><h3>Планировка</h3><p>Обмеры, карта света и два варианта расстановки. Подходит, если ремонт будете вести сами.</p><span class="big">1 400 ₽ за м²</span></li><li><h3>Полный проект</h3><p>Планировка, визуализации, чертежи и ведомость материалов. По нему можно начинать стройку.</p><span class="big">4 800 ₽ за м²</span></li><li><h3>Проект и надзор</h3><p>Полный проект, выезды на стройку каждую неделю и приёмка отделки вместе с вами.</p><span class="big">6 900 ₽ за м²</span></li></ul></div></section>
+<section class="ask" id="ask"><div class="w"><div><h2>Расскажите, куда выходят ваши окна</h2><p>Посмотрим план и скажем, какой свет будет в квартире и с чего начать.</p></div><form id="f" novalidate><label for="name">Как к вам обращаться<input type="text" id="name" autocomplete="name"></label><label for="phone">Телефон<input type="tel" id="phone" autocomplete="tel" placeholder="+7"></label><label for="side">Куда выходят окна<select id="side"><option>На юг</option><option>На восток</option><option>На запад</option><option>На север</option><option>Пока не знаю</option></select></label><button class="btn">Обсудить проект</button><p class="msg" id="msg" role="status"></p></form></div></section>
+<footer><div class="w">Концепт сайта. Бюро, цены и сроки вымышлены, интерьеры созданы в 3D.</div></footer>
+<script>{const $=i=>document.getElementById(i),mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k)),B=[[217,217,227],[239,235,232],[43,13,21]],F=[[38,22,26],[38,22,26],[250,236,226]];
+function draw(){const v=$('t').value/100,a=Math.min(1,v*2),b=Math.max(0,v*2-1);$('i1').style.opacity=a;$('i2').style.opacity=b;
+const m=8*60+Math.round(v*13*4)*15;$('clock').value=Math.floor(m/60)+':'+String(m%60).padStart(2,'0');
+$('say').textContent=v<.3?'Солнце на стене за диваном':v<.68?'Ровный дневной свет':'Включаются лампы и ниша';
+$('hero').style.setProperty('--bg',`rgb(${b?mix(B[1],B[2],b):mix(B[0],B[1],a)})`);$('hero').style.setProperty('--fg',`rgb(${b>.42?F[2]:F[0]})`)}
+let auto=0;$('t').addEventListener('input',()=>{cancelAnimationFrame(auto);draw()});draw();
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!location.hash){let s;const D=4200,go=n=>{s??=n;const k=Math.min(1,(n-s-900)/D);if(k>0){$('t').value=50*(1-Math.cos(Math.PI*2*k))*1;draw()}if(k<1)auto=requestAnimationFrame(go)};auto=requestAnimationFrame(go);$('t').addEventListener('pointerdown',()=>cancelAnimationFrame(auto))}
+$('f').addEventListener('submit',e=>{e.preventDefault();const ok=$('phone').value.replace(/\D/g,'').length>=11;$('msg').textContent=ok?'Форма работает. В концепте заявка никуда не отправляется.':'Введите телефон полностью, 11 цифр.';if(!ok)$('phone').focus()})}</script></body></html>
